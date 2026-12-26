@@ -1,0 +1,45 @@
+# Yash Kaushik
+> Applied AI engineering student based in New Delhi, India. Building practical LLM applications and retrieval systems.
+
+## About
+- BCA, Indira Gandhi National Open University (ongoing).
+- Open to AI engineering, LLM, generative AI, AI automation and agentic AI internships in Delhi NCR or remote India.
+- Independent software projects; no professional employment claimed.
+
+## Projects
+### Multimodal PDF RAG
+Answers questions about PDFs using retrieved text, tables and images.
+Extracts multimodal content, summarises it for retrieval, indexes the summaries and fetches the matching original content. The command-line interface displays extracted figures.
+- Source: https://github.com/Yashkaushik44/multimodal-pdf-rag
+- Stack: Python · LangChain · ChromaDB · Hugging Face · Groq
+- Evaluation: One six-page PDF test: 7/8 answerable questions correct; 2/2 missing requested values withheld. Target figures ranked first; results also included unrelated figures.
+
+### Local Notes RAG
+A notes-based retrieval system that answers questions from Markdown chunks.
+Uses Nomic embeddings and cosine similarity for retrieval, Qwen through Ollama, and a FastAPI query endpoint with Pydantic validation.
+- Source: https://github.com/Yashkaushik44/single-model-rag-project
+- Stack: Python · FastAPI · Ollama · NumPy
+
+### Payroll System
+Employee, department and payroll management through object-oriented Python.
+Encapsulates salary operations, department assignments and employee roles in a command-line interface.
+- Source: https://github.com/Yashkaushik44/company-employee-payroll-system
+- Stack: Python · OOP · Inheritance · Composition
+
+### Hotel Manager
+A modular C console app for guest registration, search, listing and checkout.
+Separates program components using header files and includes CMake build instructions.
+- Source: https://github.com/Yashkaushik44/hotel-management-system
+- Stack: C · CMake · Modular Design
+
+## Skills
+Core stack: Python, C, C++, Git, GitHub, Linux, OOP, REST APIs
+Applied AI: LangChain, RAG, Embeddings, FastAPI, Groq API, Ollama, ChromaDB, Hugging Face, Unstructured
+Project tools: Neovim, NumPy, pandas, Pydantic, Uvicorn, Requests, CMake
+
+## Links
+- Website: https://yashkaushik44.github.io/
+- GitHub: https://github.com/Yashkaushik44
+- LinkedIn: https://www.linkedin.com/in/yash-kaushik101
+- X: https://x.com/yashkaushik_0_0
+- Email: yashkaushik159@gmail.com
